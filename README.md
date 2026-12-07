@@ -2,8 +2,8 @@
 
 A full-stack MERN expense tracker. Users sign up, log in, and record income and expenses, then see where their money goes through category and monthly breakdowns.
 
-**Live demo:** _add your Vercel URL here_
-**API:** _add your Render URL here_
+**Live demo:** https://expense-tracker-black-ten-15.vercel.app
+**API:** https://expense-tracker-tq2z.onrender.com
 
 ## Features
 
